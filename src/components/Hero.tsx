@@ -9,7 +9,7 @@ export default function Hero() {
       </h1>
       <p className="max-w-3xl mx-auto mt-6 text-gray-400 text-lg">
         Software Engineer with ~3 years of experience building scalable,
-        end-to-end applications across healthcare, fintech, and ERP sectors.
+        end-to-end applications across healthcare, fintech, ERP system, and MRO aviation sectors.
         Proven expertise in developing robust backend architectures using{' '}
         <strong className="text-white">Go, Node.js, and Laravel</strong>,
         seamlessly integrated with responsive frontend interfaces utilizing{' '}

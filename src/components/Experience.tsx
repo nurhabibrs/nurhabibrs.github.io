@@ -1,5 +1,12 @@
 const experiences = [
   {
+    company: 'PT Garuda Maintenance Facility (GMF) AeroAsia Tbk.',
+    role: 'Trainee for ICT Engineer',
+    items: [
+      'Responsible for engineering, maintaining, and enhancing the reliability of mission-critical Maintenance, Repair, and Overhaul (MRO) operational applications in production environments.',
+    ],
+  },
+  {
     company: 'PT Ekosistem Pasar Digital',
     role: 'Back End Developer',
     items: [
